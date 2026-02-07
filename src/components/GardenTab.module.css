@@ -1,0 +1,175 @@
+.garden {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3xl);
+}
+
+/* Category */
+.category {
+  /* no extra styling needed - sections are separated by gap */
+}
+
+.categoryHeader {
+  margin-bottom: var(--space-lg);
+}
+
+.categoryHeaderText {
+  display: flex;
+  align-items: baseline;
+  gap: var(--space-sm);
+  margin-bottom: var(--space-sm);
+}
+
+.categoryName {
+  font-family: var(--font-heading);
+  font-size: var(--font-size-2xl);
+  font-weight: var(--font-weight-semibold);
+  font-style: italic;
+  color: var(--color-text);
+}
+
+.categoryIntro {
+  font-style: italic;
+  color: var(--color-text-secondary);
+  font-size: var(--font-size-base);
+  line-height: var(--line-height-relaxed);
+}
+
+.categoryEdit {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+  padding: var(--space-lg);
+  background: var(--color-bg-card);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  margin-bottom: var(--space-lg);
+}
+
+/* Works */
+.works {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xs);
+}
+
+.work {
+  padding: var(--space-md) var(--space-lg);
+  border-left: 2px solid var(--color-border-light);
+  transition: border-color var(--transition-fast);
+}
+
+.work:hover {
+  border-left-color: var(--color-accent);
+}
+
+.workHeader {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--space-md);
+  margin-bottom: var(--space-xs);
+}
+
+.workTitle {
+  font-family: var(--font-body);
+  font-size: var(--font-size-base);
+  font-weight: var(--font-weight-semibold);
+  color: var(--color-text);
+}
+
+.workCreator {
+  font-weight: var(--font-weight-normal);
+  color: var(--color-text-secondary);
+}
+
+.workActions {
+  display: flex;
+  gap: var(--space-xs);
+  flex-shrink: 0;
+  opacity: 0;
+  transition: opacity var(--transition-fast);
+}
+
+.work:hover .workActions {
+  opacity: 1;
+}
+
+/* Work editing */
+.workEdit {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+  padding: var(--space-md) var(--space-lg);
+  background: var(--color-bg-card);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+}
+
+.workEditRow {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-sm);
+}
+
+@media (max-width: 480px) {
+  .workEditRow {
+    grid-template-columns: 1fr;
+  }
+}
+
+.editActions {
+  display: flex;
+  gap: var(--space-sm);
+  align-items: center;
+}
+
+/* Add buttons and forms */
+.addWorkBtn {
+  margin-top: var(--space-md);
+  margin-left: var(--space-lg);
+}
+
+.addWorkForm {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+  margin-top: var(--space-md);
+  margin-left: var(--space-lg);
+  padding: var(--space-md);
+  background: var(--color-bg-card);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+}
+
+.addCategoryBtn {
+  align-self: flex-start;
+}
+
+.addCategoryForm {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+  padding: var(--space-lg);
+  background: var(--color-bg-card);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+}
+
+.formTitle {
+  font-family: var(--font-heading);
+  font-size: var(--font-size-xl);
+  margin-bottom: var(--space-xs);
+}
+
+/* Empty states */
+.empty,
+.emptyOwner {
+  text-align: center;
+  padding: var(--space-3xl) var(--space-lg);
+}
+
+.emptyText {
+  color: var(--color-text-muted);
+  font-style: italic;
+}
